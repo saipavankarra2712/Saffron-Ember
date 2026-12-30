@@ -1,3 +1,6 @@
+const resolvePublicAsset = (path) =>
+  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
+
 export const MENU_ITEMS = [
   {
     id: "pizza-margherita",
@@ -8,7 +11,7 @@ export const MENU_ITEMS = [
     prepTime: "18-22 min",
     veg: true,
     tag: "Bestseller",
-    image: "/images/pizza.jpg",
+    image: resolvePublicAsset("images/pizza.jpg"),
     description:
       "San Marzano tomatoes, creamy fior di latte mozzarella, fresh sweet basil, and extra-virgin olive oil on blistered dough."
   },
@@ -21,7 +24,7 @@ export const MENU_ITEMS = [
     prepTime: "15-20 min",
     veg: false,
     tag: "Chef's Pick",
-    image: "/images/burger.jpg",
+    image: resolvePublicAsset("images/burger.jpg"),
     description:
       "Two crispy-edged seared patties, aged sharp cheddar, caramelized onions, crisp lettuce, and smoky house sauce on brioche."
   },
@@ -34,7 +37,7 @@ export const MENU_ITEMS = [
     prepTime: "20-25 min",
     veg: false,
     tag: "Rich Broth",
-    image: "/images/ramen.jpg",
+    image: resolvePublicAsset("images/ramen.jpg"),
     description:
       "18-hour creamy broth topped with charred chashu, soft-boiled jammy egg, roasted nori, scallions, and toasted sesame."
   },
@@ -47,7 +50,7 @@ export const MENU_ITEMS = [
     prepTime: "15-18 min",
     veg: false,
     tag: "Fresh & Light",
-    image: "/images/bowl.jpg",
+    image: resolvePublicAsset("images/bowl.jpg"),
     description:
       "Herb-grilled chicken, sliced avocado, tri-color quinoa, roasted sweet potato, cherry tomatoes, and lemon tahini drizzle."
   },
@@ -60,7 +63,7 @@ export const MENU_ITEMS = [
     prepTime: "15-20 min",
     veg: false,
     tag: "Crowd Favorite",
-    image: "/images/tacos.jpg",
+    image: resolvePublicAsset("images/tacos.jpg"),
     description:
       "Three griddled corn tortillas stuffed with slow-braised beef, melted cheese, fresh cilantro, lime, and rich consomme dip."
   },
@@ -73,7 +76,7 @@ export const MENU_ITEMS = [
     prepTime: "12-15 min",
     veg: true,
     tag: "Sweet Finish",
-    image: "/images/dessert.jpg",
+    image: resolvePublicAsset("images/dessert.jpg"),
     description:
       "Warm 70% dark chocolate ganache center served alongside Madagascar vanilla bean gelato and fresh raspberries."
   }

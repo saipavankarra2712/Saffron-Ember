@@ -1,8 +1,10 @@
 import { useState } from "react";
-import { getDishFallbackImage } from "../data/menuItems";
+import { MENU_ITEMS, getDishFallbackImage } from "../data/menuItems";
+
+const FEATURED_DISH = MENU_ITEMS[0];
 
 export default function Hero({ cartCount, onOpenCart }) {
-  const [imgSrc, setImgSrc] = useState("/images/pizza.jpg");
+  const [imgSrc, setImgSrc] = useState(FEATURED_DISH.image);
 
   return (
     <section className="hero">
